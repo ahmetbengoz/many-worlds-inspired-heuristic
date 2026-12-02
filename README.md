@@ -1,4 +1,6 @@
-# Influence redundancy and structural diversity in population based traveling salesman search
+# Diversity feedback and crowding schedules in symmetric TSP search
+
+The [schedule-transfer study](analysis/schedule/README.md) includes complete action masks and best tours for the pilot, twelve fresh seeds on 56 instances, and the canonical GEO sensitivity. This extension has its own source and record files. The v6.0.0 Zenodo DOI below identifies the preceding experiments only.
 
 ## Version 6.0.0 reproducibility package
 
