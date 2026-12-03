@@ -1,0 +1,57 @@
+name,file,reference,kind,ref_kind
+berlin52,berlin52.tsp,7542,EUC_2D,published optimum
+ch150,ch150.tsp,6528,EUC_2D,published optimum
+d493,d493.tsp,35002,EUC_2D,published optimum
+eil76,eil76.tsp,538,EUC_2D,published optimum
+kroA100,kroA100.tsp,21282,EUC_2D,published optimum
+lin318,lin318.tsp,42029,EUC_2D,published optimum
+pcb442,pcb442.tsp,50778,EUC_2D,published optimum
+pr439,pr439.tsp,107217,EUC_2D,published optimum
+pr76,pr76.tsp,108159,EUC_2D,published optimum
+rat99,rat99.tsp,1211,EUC_2D,published optimum
+tsp225,tsp225.tsp,3916,EUC_2D,published optimum
+a280,a280.tsp,2579,EUC_2D,published optimum
+clustered100,clustered100.tsp,29163,EUC_2D,best feasible LKH reference
+clustered1000,clustered1000.tsp,78126,EUC_2D,best feasible LKH reference
+clustered250,clustered250.tsp,40004,EUC_2D,best feasible LKH reference
+clustered500,clustered500.tsp,45242,EUC_2D,best feasible LKH reference
+d657,d657.tsp,48912,EUC_2D,published optimum
+eil101,eil101.tsp,629,EUC_2D,published optimum
+pcb1173,pcb1173.tsp,56892,EUC_2D,published optimum
+pr1002,pr1002.tsp,259045,EUC_2D,published optimum
+rat575,rat575.tsp,6773,EUC_2D,published optimum
+rat783,rat783.tsp,8806,EUC_2D,published optimum
+rd400,rd400.tsp,15281,EUC_2D,published optimum
+u574,u574.tsp,36905,EUC_2D,published optimum
+uniform100,uniform100.tsp,75848,EUC_2D,best feasible LKH reference
+uniform1000,uniform1000.tsp,230131,EUC_2D,best feasible LKH reference
+uniform250,uniform250.tsp,118440,EUC_2D,best feasible LKH reference
+uniform500,uniform500.tsp,165328,EUC_2D,best feasible LKH reference
+att48,att48.tsp,10628,ATT,published optimum
+att532,att532.tsp,27686,ATT,published optimum
+gr96,gr96.tsp,55209,GEO,published optimum
+gr137,gr137.tsp,69853,GEO,published optimum
+gr202,gr202.tsp,40160,GEO,published optimum
+gr229,gr229.tsp,134602,GEO,published optimum
+gr431,gr431.tsp,171414,GEO,published optimum
+gr666,gr666.tsp,294358,GEO,published optimum
+gr120,gr120.tsp,6942,EXPLICIT,published optimum
+si175,si175.tsp,21407,EXPLICIT,published optimum
+si535,si535.tsp,48450,EXPLICIT,published optimum
+pcb3038,pcb3038.tsp,137694,EUC_2D,published optimum
+uniform100_s2,uniform100_s2.tsp,75374,EUC_2D,best feasible LKH reference
+uniform100_s3,uniform100_s3.tsp,77440,EUC_2D,best feasible LKH reference
+uniform250_s2,uniform250_s2.tsp,116622,EUC_2D,best feasible LKH reference
+uniform250_s3,uniform250_s3.tsp,120147,EUC_2D,best feasible LKH reference
+uniform500_s2,uniform500_s2.tsp,165076,EUC_2D,best feasible LKH reference
+uniform500_s3,uniform500_s3.tsp,162695,EUC_2D,best feasible LKH reference
+uniform1000_s2,uniform1000_s2.tsp,227611,EUC_2D,best feasible LKH reference
+uniform1000_s3,uniform1000_s3.tsp,232188,EUC_2D,best feasible LKH reference
+clustered100_s2,clustered100_s2.tsp,32224,EUC_2D,best feasible LKH reference
+clustered100_s3,clustered100_s3.tsp,34045,EUC_2D,best feasible LKH reference
+clustered250_s2,clustered250_s2.tsp,34956,EUC_2D,best feasible LKH reference
+clustered250_s3,clustered250_s3.tsp,45082,EUC_2D,best feasible LKH reference
+clustered500_s2,clustered500_s2.tsp,56051,EUC_2D,best feasible LKH reference
+clustered500_s3,clustered500_s3.tsp,52589,EUC_2D,best feasible LKH reference
+clustered1000_s2,clustered1000_s2.tsp,83453,EUC_2D,best feasible LKH reference
+clustered1000_s3,clustered1000_s3.tsp,73857,EUC_2D,best feasible LKH reference

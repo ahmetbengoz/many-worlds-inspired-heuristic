@@ -1,4 +1,7 @@
-# Diversity feedback and crowding schedules in symmetric TSP search
+# Evaluating feedback in routing and scheduling heuristics
+
+The [crossed-schedule experiments](analysis/crossed/README.md) compare live control with complete schedules transferred across random seeds on the same instance. They include TSPLIB, exact single-machine scheduling and the 375 OR-Library weighted-tardiness benchmarks. The original population experiments and their archive remain available below.
+
 
 The [schedule-transfer study](analysis/schedule/README.md) includes complete action masks and best tours for the pilot, twelve fresh seeds on 56 instances, and the canonical GEO sensitivity. This extension has its own source and record files. The v6.0.0 Zenodo DOI below identifies the preceding experiments only.
 
